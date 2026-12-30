@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dr-starck66.github.io/wine-else-fiches-viticoles/sitemap.xml

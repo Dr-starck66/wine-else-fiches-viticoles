@@ -1,0 +1,15 @@
+categorie;poste;montant_eur;annee;statut_donnee;reference_justificatif;commentaire
+initial;machine;;0;A_VERIFIER;;
+initial;options_necessaires;;0;A_VERIFIER;;
+initial;transport_dechargement;;0;A_VERIFIER;;
+initial;installation_et_adaptations;;0;A_VERIFIER;;
+initial;formation_mise_en_service;;0;A_VERIFIER;;
+initial;pieces_initiales;;0;A_VERIFIER;;
+annuel;energie;;1;A_VERIFIER;;
+annuel;consommables;;1;A_VERIFIER;;
+annuel;entretien;;1;A_VERIFIER;;
+annuel;assurance;;1;A_VERIFIER;;
+annuel;services_logiciels;;1;A_VERIFIER;;
+annuel;couts_arrets_scenario;;1;A_VERIFIER;;
+fin;cout_fin_de_vie;;;A_VERIFIER;;
+credit;revente_nette_scenario;;;A_VERIFIER;;
